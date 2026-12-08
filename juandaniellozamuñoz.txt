@@ -1,1 +1,8 @@
 sistema de gestion de datos de horarios y asistencias
+
+requisito1 Registro y almacenamiento de datos: El sistema debe permitir a los usuarios ingresar, validar y guardar nuevos registros de información de manera estructurada en la base de datos
+
+requisito2 Consulta y filtrado de información, en si el sistema debe ofrecer una herramienta de búsqueda y filtros por criterios específicos
+
+requisito3 Actualización y eliminación de registros: El sistema debe permitir modificar los datos existentes o dar de baja registros obsoletos
+
